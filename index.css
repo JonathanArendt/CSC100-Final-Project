@@ -1,0 +1,130 @@
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, a, section {
+	margin: 0;
+	padding: 0;
+
+	border: 0;
+}
+
+/* Set background color for the whole page */
+body {
+	background-color: #222;
+	font-family: Arial, sans-serif;
+}
+
+/* Style the header */
+header {
+	background-color: #003;
+	color: #fff;
+	text-align: center;
+	padding: 20px;
+}
+
+/* Style the section */
+section {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	background-color: #333;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+hr {
+	height:2px;
+	border-width:0;
+	color:#282828;
+	background-color:#282828;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+/* Style the headings */
+h1 {
+	color: #FFF;
+}
+h2 {
+	color: #DDD;
+	margin-bottom:5px;
+}
+
+/* Style the paragraphs */
+p, ul {
+	font-size: 16px;
+	line-height: 1.5;
+	margin-bottom: 20px;
+	color:#BBB;
+	text-indent:25px;
+}
+
+/* Style the list */
+ul {
+	text-indent: 0;
+	list-style: disc;
+}
+ul li ul {
+	list-style: circle;
+	margin-bottom: 0;
+}
+
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+.image {
+	border-style:solid;
+	border-color:#444;
+	padding:10px;
+	border-width: 4px;
+	border-radius: 25px;
+}
+.vertical {
+	max-width: 250px;
+	height: auto;
+	flex: 0 1 250px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.horizontal {
+	max-width: 500px;
+	min-width: 25%;
+	height: auto;
+	flex: 1 1 250px;
+	margin-left: auto;
+	margin-right: auto;
+	
+}
+.content {
+	flex: 1 1 300px;
+}
+
+.description {
+	text-align: center;
+	font-size: 12px;
+	line-height: 1.5;
+	color:#BBB;
+}
+.description a {
+	font-size:13px;
+	overflow-wrap: break-word;
+}
+.description a:link {
+	color:#33E;
+}
+.description a:visited {
+	color:rgb(164, 0, 0);
+}
+img {
+	max-width: 100%;
+	height: auto;
+	display: block; 
+	border-radius: 15px;
+	margin-bottom:5px;
+
+}
+
+
+
+
